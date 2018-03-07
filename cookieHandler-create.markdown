@@ -1,5 +1,4 @@
-# A17.Helpers.cookieCreate
-* v.1
+# cookieHandler.cookieCreate
 
 ## description
 Creates a cookie with optional expiration date
@@ -17,7 +16,9 @@ Creates a cookie with optional expiration date
 
 ## example usage:
 ```js
-A17.Helpers.cookieCreate('splash',true,1);
+import { cookieHandler } from '@area17/a17-helpers';
+
+cookieHandler.create('splash',true,1);
 ```
 
 ## thanks to

@@ -1,5 +1,4 @@
-# A17.Helpers.cookieDelete
-* v.1
+# cookieHandler.cookieDelete
 
 ## description
 Deletes a named cookie
@@ -15,7 +14,9 @@ Deletes a named cookie
 
 ## example usage:
 ```js
-A17.Helpers.cookieDelete("splash");
+import { cookieHandler } from '@area17/a17-helpers';
+
+cookieHandler.delete("splash");
 ```
 
 ## thanks to

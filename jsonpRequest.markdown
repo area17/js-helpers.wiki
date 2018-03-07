@@ -1,11 +1,10 @@
-# A17.Helpers.jsonpRequest
-* v.1
+# jsonpRequest
 
 ## description
 Performs jsonp requests - by writing script tags into the page and setting up the callback function to run on success
 
 ## requires
-* A17.Helpers.turnObjectToQueryString
+* turnObjectToQueryString (handled automatically)
 
 ## parameters
 settings object - required:
@@ -21,7 +20,7 @@ settings object - required:
 
 ## example usage:
 ```js
-A17.Helpers.jsonpRequest({
+jsonpRequest({
   url: 'https://api.instagram.com/v1/media/shortcode/9lMUPcwbzg',
   callback: 'my_callback',
   data: {

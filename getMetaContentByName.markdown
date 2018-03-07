@@ -1,5 +1,4 @@
-# A17.Helpers.getMetaContentByName
-* v.1
+# getMetaContentByName
 
 ## description
 Returns a metatag content by name
@@ -15,5 +14,5 @@ Returns a metatag content by name
 
 ## example usage:
 ```js
-var username = A17.Helpers.getMetaContentByName("username");
+var token = getMetaContentByName('csrf-token');
 ```

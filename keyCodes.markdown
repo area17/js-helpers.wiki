@@ -1,5 +1,4 @@
-# A17.Helpers.keyCodes
-* v.1
+# keyCodes
 
 ## description
 Abstraction of commonly used key codes.
@@ -18,7 +17,7 @@ Abstraction of commonly used key codes.
 ## example usage:
 ```js
 document.addEventListener('keydown', function(e) {
-  if (e.keyCode == A17.Helpers.keyCodes.esc) {
+  if (e.keyCode == keyCodes.esc) {
     console.log('Escape key pressed');
   }
 });

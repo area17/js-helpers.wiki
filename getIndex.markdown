@@ -1,5 +1,4 @@
-# A17.Helpers.getIndex
-* v.1
+# getIndex
 
 ## description
 Returns the index of a node in a nodeList
@@ -16,5 +15,11 @@ Returns the index of a node in a nodeList
 
 ## example usage:
 ```js
-var index = A17.Helpers.getIndex(el);
+var index = getIndex(el);
+```
+
+```js
+var links = document.querySelectorAll('a');
+var clickedLink = event.target;
+var index = getIndex(clickedLink, links);
 ```

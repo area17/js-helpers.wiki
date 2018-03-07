@@ -1,5 +1,4 @@
-# A17.Helpers.cookieRead
-* v.1
+# cookieHandler.cookieRead
 
 ## description
 Returns the value of a named cookie
@@ -15,7 +14,9 @@ Returns the value of a named cookie
 
 ## example usage:
 ```js
-A17.Helpers.cookieRead("splash"); // value or null if cookie doesn't exist
+import { cookieHandler } from '@area17/a17-helpers';
+
+cookieHandler.read("splash"); // value or null if cookie doesn't exist
 ```
 
 ## thanks to

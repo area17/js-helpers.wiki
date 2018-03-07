@@ -1,11 +1,10 @@
-# A17.Helpers.ajaxRequest
-* v.1.4
+# ajaxRequest
 
 ## description
 Performs ajax requests
 
 ## requires
-* A17.Helpers.turnObjectToQueryString
+* queryStringHandler (handled automatically)
 
 ## parameters
 settings object - required:
@@ -21,7 +20,9 @@ settings object - required:
 
 ## example usage:
 ```js
-A17.Helpers.ajaxRequest({
+import { ajaxRequest } from '@area17/a17-helpers';
+
+ajaxRequest({
   url: '/form-post.php',
   type: 'POST',
   data: {

@@ -1,5 +1,4 @@
-# A17.Helpers.escapeString
-* v.1
+# escapeString
 
 ## description
 Strips a string of HTML and returns a URI encoded string of the text content of a string,
@@ -9,7 +8,7 @@ useful for social sharing links
 * nothing
 
 ## parameters
-* str - required - string
+* str - required - string to be stripped
 
 ## returns
 * URI encoded string

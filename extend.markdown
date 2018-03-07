@@ -1,5 +1,4 @@
-# A17.Helpers.extend
-* v.2
+# extend
 
 ## description
 Merges the contents of two objects together

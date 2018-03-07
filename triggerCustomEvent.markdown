@@ -1,4 +1,4 @@
-# A17.Helpers.triggerCustomEvent
+# triggerCustomEvent
 * v.1
 
 ## description
@@ -23,7 +23,7 @@ Triggers a custom event
 
 ## example usage:
 ```js
-A17.Helpers.triggerCustomEvent(document,"session_open",{
+triggerCustomEvent(document,"session_open",{
   verified:true
 });
 ```

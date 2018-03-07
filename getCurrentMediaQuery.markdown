@@ -1,8 +1,7 @@
-# A17.Helpers.getCurrentMediaQuery
-* v.1
+# getCurrentMediaQuery
 
 ## description
-Returns the current media query in use by looking at the font-family of the head of the document and text in some pseudo content
+Returns the current media query in use by looking at the font-family of the head of the document and text in pseudo content on the body. Useful for running JS functions at certain breakpoints without holding breakpoint size information in CSS and JS.
 
 ## requires
 * specific HTML
@@ -15,7 +14,7 @@ Returns the current media query in use by looking at the font-family of the head
 
 ## example usage:
 ```js
-var mq = A17.Helpers.getCurrentMediaQuery();
+var mq = getCurrentMediaQuery(); // returns 'large' (if viewport at large size)
 ```
 
 ## CSS required
@@ -50,3 +49,5 @@ body {
     }
   }
 ```
+
+The A17 Boilerplate has this built in.
