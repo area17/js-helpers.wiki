@@ -19,5 +19,5 @@ useful for social sharing links
 ```
 ```js
 var title = document.getElementsByTagName("h1")[0].innerHTML;
-var title_safe = A17.Helpers.escapeString(title); // "Optical%20Cortex%20AREA%2017"
+var title_safe = escapeString(title); // "Optical%20Cortex%20AREA%2017"
 ```

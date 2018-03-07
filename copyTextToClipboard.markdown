@@ -16,7 +16,7 @@ Copies a string to the clipboard, if successful shows an alert with a message
 ## example usage:
 ```js
 var stringToCopy = "Hello World";
-A17.Helpers.copyTextToClipboard(stringToCopy);
+copyTextToClipboard(stringToCopy);
 ```
 
 ## thanks to:

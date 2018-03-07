@@ -1,5 +1,4 @@
-# A17.Helpers.objectifyForm
-* v.1
+# objectifyForm
 
 ## description
 Generates a JS Object out of a form
@@ -15,18 +14,18 @@ Generates a JS Object out of a form
 
 ## example usage:
 ```html
-<form id="form">
-  <label for="name">Name</label>
-  <input type="text" id="name" name="name" value="Mike">
-  <label for="description">Description</label>
-  <textarea id="description" name="description">Interface Engineer</textarea>
-  <label><input type="radio" name="role" value="FE" checked> FE</label>
-  <label><input type="radio" name="role" value="BE"> BE</label>
-  <label><input type="checkbox" name="staff" value="staff" checked> Staff</label>
+<form id='form'>
+  <label for='name'>Name</label>
+  <input type='text' id='name' name='name' value='Mike'>
+  <label for='description'>Description</label>
+  <textarea id='description' name='description'>Interface Engineer</textarea>
+  <label><input type='radio' name='role' value='FE' checked> FE</label>
+  <label><input type='radio' name='role' value='BE'> BE</label>
+  <label><input type='checkbox' name='staff' value='staff' checked> Staff</label>
 </form>
 ```
 ```js
-var form = document.getElementsById("form");
-var form_data = A17.Helpers.objectifyForm(form);
-// Object {name: "Mike", description: "Interface Engineer", role: "FE", staff: "staff"}
+var form = document.getElementsById('form');
+var form_data = objectifyForm(form);
+// Object {name: 'Mike', description: 'Interface Engineer', role: 'FE', staff: 'staff'}
 ```

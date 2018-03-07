@@ -17,7 +17,9 @@ Hunts through the page to set up any `data-behaviors`, listens for new content a
 In a `DOMContentLoaded` function:
 
 ```js
-manageBehaviors();
+document.addEventListener('DOMContentLoaded', function(){
+  manageBehaviors();
+});
 ```
 
 The default init listens for event `page:updated` which will look at the list of `A17.activeBehaviors` and check the related elements are still in the document. If not, it triggers the behaviors' destroy functions. And then it checks for new `data-behaviors` and inits them.

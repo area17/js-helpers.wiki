@@ -1,8 +1,7 @@
-# A17.Helpers.oritentationChangeFix
-* v.1
+# oritentationChangeFix
 
 ## description
-Stopping iOS devices scaling up when rotating from portrait to landcape
+Stopping iOS devices scaling up when rotating from portrait to landscape
 
 ## requires
 * nothing
@@ -15,8 +14,7 @@ Stopping iOS devices scaling up when rotating from portrait to landcape
 
 ## example usage:
 ```js
-A17.Helpers.oritentationChangeFix();
-// (included at the bottom of this file)
+oritentationChangeFix();
 ```
 
 ## thanks to

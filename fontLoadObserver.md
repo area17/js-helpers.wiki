@@ -1,7 +1,7 @@
 # fontLoadObserver
 
 ## description
-Adds a class and to the document and writes a cookie when fonts have loaded
+Adds a class and to the document and writes a cookie when fonts have loaded. Your project maybe using something like Typekit that comes with its own font observers.
 
 ## requires
 * [fontfaceonload v1.0.2](https://github.com/zachleat/fontfaceonload) (handled automatically)

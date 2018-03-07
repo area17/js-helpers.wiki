@@ -1,5 +1,4 @@
-# A17.Helpers.scrollToY
-* v.2
+# scrollToY
 
 ## description
 Scroll to a y position
@@ -8,7 +7,7 @@ Scroll to a y position
 * nothing
 
 ## parameters
-options object
+options object:
 * options.el - required - node or document to scroll
 * options.offset - required - number, final scroll to position
 * options.duration - optional - ms, defaults to 250
@@ -20,7 +19,7 @@ options object
 
 ## example usage:
 ```js
-A17.Helpers.scrollToY({
+scrollToY({
   el: document,
   offset: 1000,
   duration: 250,
@@ -29,9 +28,9 @@ A17.Helpers.scrollToY({
 ```
 
 ```js
-A17.Helpers.scrollToY({
+scrollToY({
   el: document.getElementById("scroll_div"),
-  offset: A17.Helpers.getOffset(document.getElementById("scrollable_content_bottom")).top,
+  offset: getOffset(document.getElementById("scrollable_content_bottom")).top,
   duration: 500,
   easing: "easeInOut",
   onComplete: function(){

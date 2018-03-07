@@ -1,10 +1,7 @@
 # triggerCustomEvent
-* v.1
 
 ## description
 Triggers a custom event
-
-**NB: if using a library you might not need this**
 
 ## requires
 * nothing
@@ -15,15 +12,11 @@ Triggers a custom event
 * data - optional - any data that lives with your event
 
 ## returns
-* object of parameters, eg:
-{
-  param1: "param1value",
-  param2: "param2value"
-}
+* nothing
 
 ## example usage:
 ```js
-triggerCustomEvent(document,"session_open",{
+triggerCustomEvent(document,'session_open',{
   verified:true
 });
 ```

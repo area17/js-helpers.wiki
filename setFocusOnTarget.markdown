@@ -1,5 +1,4 @@
-# A17.Helpers.setFocusOnTarget
-* v.1
+# setFocusOnTarget
 
 ## description
 Sets focus on a node
@@ -14,11 +13,12 @@ Sets focus on a node
 * nothing
 
 ## example usage:
-
 ```js
 var button = document.querySelector('button');
-A17.Helpers.setFocusOnTarget(button); // the button will be focused
+setFocusOnTarget(button); // the button will be focused
+```
 
+```js
 var h1 = document.querySelector('h1');
-A17.Helpers.setFocusOnTarget(h1); // the h1 will be focused
+setFocusOnTarget(h1); // the h1 will be focused
 ```
