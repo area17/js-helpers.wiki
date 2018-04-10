@@ -9,7 +9,7 @@ Returns the current media query in use by looking at the font-family of the head
 * [getCurrentMediaQuery](getCurrentMediaQuery)
 
 ## parameters
-* bp - required - breakpoint to match
+* bp - required - the breakpoint to match current breakpoint against
 
 ## returns
 * boolean
