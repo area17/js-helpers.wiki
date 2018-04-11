@@ -16,5 +16,12 @@ Returns the current media query in use by looking at the font-family of the head
 
 ## example usage:
 ```js
-var isLargeViewport = isBreakpoint('large+'); // returns true (if viewport as large or larger than the 'large' size)
+// returns true (if viewport is 'medium' size)
+var isMediumViewport = isBreakpoint('medium');
+
+// returns true (if viewport is large or larger than the 'large' size)
+var isLargerViewport = isBreakpoint('large+');
+
+// returns true (if viewport is small or smaller than the 'small' size)
+var isSmallerViewport = isBreakpoint('small-');
 ```
