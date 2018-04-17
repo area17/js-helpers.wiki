@@ -19,35 +19,30 @@ var mq = getCurrentMediaQuery(); // returns 'large' (if viewport at large size)
 
 ## CSS required
 ```css
-body {
+body:after {
+  font: 0/0 a;
+  color: transparent;
+  text-shadow: none;
+  width: 1px;
+  height: 1px;
+  margin: -1px 0 0 -1px;
+  position: absolute;
+  left: -1px;
+  top: -1px;
 }
+@media (max-width: 767px) {
+  head {
+    font-family: 'small';
+  }
   body:after {
-    font: 0/0 a;
-    color: transparent;
-    text-shadow: none;
-    width: 1px;
-    height: 1px;
-    margin: -1px 0 0 -1px;
-    position: absolute;
-    left: -1px;
-    top: -1px;
+    content: 'small';
   }
-  @media (max-width: 767px) {
-    head {
-      font-family: 'small';
-    }
-    body:after {
-      content: 'small';
-    }
+}
+@media (max-width: 768px) {
+  head {
+    font-family: 'medium';
   }
-  @media (max-width: 768px) {
-    head {
-      font-family: 'medium';
-    }
-    body:after {
-      content: 'medium';
-    }
+  body:after {
+    content: 'medium';
   }
-```
-
-The A17 Boilerplate has this built in.
+}
