@@ -5,6 +5,8 @@ Checks if the current breakpoint matches the passed breakpoint. Breakpoints are 
 
 Returns the current media query in use by looking at the font-family of the head of the document and text in pseudo content on the body. Useful for running JS functions at certain breakpoints without holding breakpoint size information in CSS and JS.
 
+You can override the default breakpoints using the `breakpoints` property on the global `A17` object in app.js.
+
 ## requires
 * [getCurrentMediaQuery](getCurrentMediaQuery)
 
@@ -24,4 +26,11 @@ var isLargerViewport = isBreakpoint('large+');
 
 // returns true (if viewport is 'small' or 'xsmall' size)
 var isSmallerViewport = isBreakpoint('small-');
+```
+
+```js
+// app.js
+// override default breakpoints (optional)
+var A17 = window.A17 || {};
+A17.breakpoints = [ 'small', 'medium', 'large' ];
 ```
