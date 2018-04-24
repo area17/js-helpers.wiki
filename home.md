@@ -33,6 +33,7 @@ or, cherry pick individual helpers:
 * [getOffset](getOffset) - Get the current coordinates of a node, relative to the document (uses `getBoundingClientRect`)
 * [getUrlParameterByName](getUrlParameterByName) - Returns value of a parameter from a query string
 * [keyCodes](keyCodes) - Abstraction of commonly used keycodes **NB: object not a function**
+* [isBreakpoint](isBreakpoint) - compare a breakpoint string against current CSS breakpoint
 * [jsonpRequest](jsonpRequest) - Performs JSONP requests
 * [lazyLoad](lazyLoad) - Lazy load images, videos, iframes, a A17-helperised version of: [https://github.com/area17/lazyload](https://github.com/area17/lazyload)
 * [manageBehaviors](manageBehaviors) - inits and manages page data-behaviors on initial load and on page update
