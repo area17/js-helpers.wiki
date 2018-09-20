@@ -50,7 +50,6 @@ ajaxRequest({
 
 You can abort the ajax request by assigning your request to a variable:
 
-## example usage:
 ```js
 import { ajaxRequest } from '@area17/a17-helpers';
 
