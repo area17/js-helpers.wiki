@@ -47,3 +47,25 @@ ajaxRequest({
   }
 });
 ```
+
+You can abort the ajax request by assigning your request to a variable:
+
+## example usage:
+```js
+import { ajaxRequest } from '@area17/a17-helpers';
+
+let myReq = ajaxRequest({
+  url: '/data.php',
+  type: 'GET',
+  onSuccess: function(data){
+    el.innerHTML = data;
+  },
+  onError: function(data){
+    alert(data);
+  }
+});
+
+if (OH_NOES_WE_NEED_TO_CANCEL_RIGHT_NOW_OR_ELSE) {
+  myReq.abort();
+}
+```
