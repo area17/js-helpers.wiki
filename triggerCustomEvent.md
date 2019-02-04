@@ -1,5 +1,10 @@
 # triggerCustomEvent
 
+**🚨Deprecation notice🚨**
+
+Q3 of 2019 this will be removed from a17-helpers. 
+Consider using [CustomEvent](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent/) instead. BP v6.0.3+ has a polyfill for CustomEvent for IE11's lack of `new` constructor.
+
 ## description
 Triggers a custom event
 
