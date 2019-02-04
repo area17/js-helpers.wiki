@@ -1,7 +1,9 @@
 # objectifyForm
 
 ## description
-Generates a JS Object out of a form
+Generates a JS Object out of a form. **Note:** does not add items from `input[type=file]` or `input[disabled]`.
+
+You may also consider using [FormData](https://developer.mozilla.org/en-US/docs/Web/API/FormData) noting IE11 and Safari 10 can only make FormData and not interrogate or update the data.
 
 ## requires
 * nothing
