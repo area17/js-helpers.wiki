@@ -1,6 +1,6 @@
 # forEach
 
-**Deprecation notice**
+**🚨Deprecation notice🚨**
 
 Q3 of 2019 this will be removed from a17-helpers. 
 Consider using [Array.prototype.forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) and [NodeList.prototype.forEach](https://developer.mozilla.org/en-US/docs/Web/API/NodeList/forEach) instead. BP v5.0.5+ has a polyfill for NodeList.prototype.forEach.
