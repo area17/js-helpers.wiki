@@ -1,7 +1,7 @@
 # lazyLoad
 
 ## description
-A A17-helperised version of: [https://github.com/area17/lazyload](https://github.com/area17/lazyload) (v2.0.0 / 2018-03-06)
+A A17-helperised version of: [https://github.com/area17/lazyload](https://github.com/area17/lazyload) (v2.1.1 / 2018-04-01)
 
 ## requires
 * nothing
