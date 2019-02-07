@@ -1,5 +1,10 @@
 # manageBehaviors
 
+**🚨Deprecation notice🚨**
+
+Q3 of 2019 this will be removed from a17-helpers. 
+`manageBehaviors` is so specific to the A17 method of triggering and writing behaviors that its being updated and moved into A17 Boilerplate where it can sit with its new counterpart `createBehavior`.
+
 ## description
 Hunts through the page to set up any `data-behaviors`, listens for new content and page updated events to init any new `data-behaviors` and destroy any `data-behaviors` on elements that have been removed.
 
