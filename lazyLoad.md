@@ -30,7 +30,7 @@ Or, with options:
 lazyLoad({
   pageUpdatedEventName: 'spfdone',
   elements: 'img[data-src]',
-  rootMargin: '0px 0px 30% 0px'
+  rootMargin: '0px 0px 30% 0px',
   threshold: [0, 10, 20, 0],
   maxFrameCount: 2,
 });
