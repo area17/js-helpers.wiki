@@ -83,6 +83,6 @@ Written using [Mochajs](http://mochajs.org) and [Chai.js](http://chaijs.com/), c
 * Make your changes
 * Bump the version number
 * Test it, you may need to update the tests in /test/
-* Update the [wiki](https://code.area17.com/a17/a17-helpers/wikis/home) document for it if required
+* Update the [wiki](https://github.com/area17/js-helpers/wiki) document for it if required
 * Tell @fe in the developers Hipchat room
 * Have an 🍦
