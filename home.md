@@ -33,6 +33,7 @@ or, cherry pick individual helpers:
 * [getOffset](getOffset) - Get the current coordinates of a node, relative to the document (uses `getBoundingClientRect`)
 * [getUrlParameterByName](getUrlParameterByName) - Returns value of a parameter from a query string
 * [keyCodes](keyCodes) - Abstraction of commonly used keycodes **NB: object not a function**
+* [ios100vhFix](ios100vhFix) - stop iOS devices scaling up when rotating from portrait to landscape
 * [isBreakpoint](isBreakpoint) - compare a breakpoint string against current CSS breakpoint
 * [jsonpRequest](jsonpRequest) - Performs JSONP requests
 * [messages](messages) - Growl like messages
@@ -48,6 +49,7 @@ or, cherry pick individual helpers:
 * [scrollToY](scrollToY) - Animated scroll to position
 * [sentEventToSegmentio](sentEventToSegmentio) - Tracks site wide requests for analytics events. Catches events before segment.io is ready, stores them and tries them again when it is ready. Follows conventions from segment.io: https://segment.com/docs/libraries/analytics.js/#selecting-integrations Checks a meta tag on init for identifying the user
 * [setFocusOnTarget](setFocusOnTarget) - Sets focus on target node
+* [Store](Store) - Create your store with actions, mutations and an initial state
 
 ## Deprecated
 
