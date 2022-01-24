@@ -1,4 +1,4 @@
-# oritentationChangeFix
+# orientationChangeFix
 
 ## description
 Stopping iOS devices scaling up when rotating from portrait to landscape
@@ -14,10 +14,10 @@ Stopping iOS devices scaling up when rotating from portrait to landscape
 
 ## example usage:
 ```js
-import { oritentationChangeFix } from '@area17/a17-helpers';
+import { orientationChangeFix } from '@area17/a17-helpers';
 
 document.addEventListener("DOMContentLoaded", () => {
-  oritentationChangeFix();
+  orientationChangeFix();
 });
 ```
 

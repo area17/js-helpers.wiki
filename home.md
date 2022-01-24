@@ -37,7 +37,7 @@ or, cherry pick individual helpers:
 * [jsonpRequest](jsonpRequest) - Performs JSONP requests
 * [messages](messages) - Growl like messages
 * [objectifyForm](objectifyForm) - Generates a JS Object out of a form
-* [oritentationChangeFix](oritentationChangeFix) - Stopping iOS devices scaling up when rotating from portrait to landscape
+* [orientationChangeFix](orientationChangeFix) - Stopping iOS devices scaling up when rotating from portrait to landscape
 * [purgeProperties](purgeProperties) - Removes all properties from an object
 * queryStringHandler
   * [toObject](queryStringHandler-toObject) - Takes the passed URL, or the current browser URL and returns an object of query string parameters
