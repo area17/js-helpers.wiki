@@ -1,5 +1,3 @@
-# ajaxRequest
-
 ## description
 Performs ajax requests
 

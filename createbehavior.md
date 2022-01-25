@@ -1,6 +1,6 @@
 `createBehavior` is a factory function for defining a new behavior.
 
-# Getting Started
+## Getting Started
 
 Here's an example, where we define an "Accordion" behavior:
 
@@ -29,7 +29,7 @@ export default Accordion;
 2. **Instance methods** `Object<string,Function>`
 3. **Lifecycle** `Object<string,any>` See [Lifecycle](#lifecycle)
 
-## Lifecycle
+### Lifecycle
 
 The following lifecycle properties are supported:
 
@@ -39,11 +39,11 @@ The following lifecycle properties are supported:
 - **disabled** `Function` - Called on `accordionInstance.disable()` (See [Breakpoints](#breakpoints))
 - **mixins** `Array<Object>` - An array of mixin objects (See [Mixins](#mixins))
 
-# Features
+## Features
 
 Whilst you can still define a behavior as a standard function, using `createBehavior` enables the following features:
 
-## Parsed options
+### Parsed options
 
 All data attributes on the root node with the following format: `data-[BehaviorName]-[myoption]` will be captured into the `this.options` object as `this.options.myoption`.
 
@@ -60,7 +60,7 @@ init() {
 
 ***Note: There are no types for these options, and they are not parsed like jQuery data attributes. (TODO!)***
 
-## Child querying 
+### Child querying
 
 Child elements can be queried concisely, like so:
 
@@ -80,7 +80,7 @@ init() {
 }
 ```
 
-## Breakpoints
+### Breakpoints
 
 Behaviors can be scoped to a breakpoint. This creates opportunities for more generic behaviors, that can differ from instance-to-instance. For example, some instances of the Accordion behavior might only apply to mobile.
 
@@ -127,7 +127,7 @@ window.A17.onReady = function() {
 
 (The config format is similar to `$breakpoints` `_variables.scss`. TODO: automate this?)
 
-## Sub-behaviors
+### Sub-behaviors
 
 Whilst on most occasions, the behavior will be instantiated declaratively from HTML attributes, it's also possible to instantiate from JavaScript:
 
@@ -168,7 +168,7 @@ init() {
 
 `addSubBehavior` will also run its `init()` immediately, and also run its `destroy()` whenever the parent behavior is destroyed.
 
-## Mixins
+### Mixins
 
 Shared functionality can be composed onto a behavior, without it having to be behaviors themselves.
 

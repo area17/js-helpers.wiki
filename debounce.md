@@ -1,5 +1,3 @@
-# debounce
-
 ## description
 Returns a function that will only run N milliseconds after it stops being called. Or optionally will only run once during multiple calls, and won't run again until N milliseconds after the last call.
 

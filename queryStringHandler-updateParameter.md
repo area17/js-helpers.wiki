@@ -1,5 +1,3 @@
-# queryStringHandler.updateParameter
-
 ## description
 Updates a specified key's value in a query string
 

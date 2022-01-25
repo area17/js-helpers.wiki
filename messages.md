@@ -1,5 +1,3 @@
-# messages
-
 ## description
 Growl like messages
 

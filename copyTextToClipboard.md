@@ -1,5 +1,3 @@
-# copyTextToClipboard
-
 ## description
 Copies a string to the clipboard, if successful shows an alert with a message
 

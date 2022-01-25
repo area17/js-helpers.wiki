@@ -1,5 +1,3 @@
-# getMetaContentByName
-
 ## description
 Returns a metatag content by name
 

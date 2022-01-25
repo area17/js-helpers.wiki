@@ -1,5 +1,3 @@
-# keyCodes
-
 ## description
 Abstraction of commonly used key codes.
 

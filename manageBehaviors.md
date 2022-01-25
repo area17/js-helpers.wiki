@@ -1,5 +1,3 @@
-# manageBehaviors
-
 **🚨Deprecation notice🚨**
 
 Q3 of 2019 this will be removed from a17-helpers. 

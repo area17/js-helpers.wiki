@@ -1,5 +1,3 @@
-# queryStringHandler.toObject
-
 ## description
 Takes the passed URL, or the current browser URL and returns an object of query string parameters
 

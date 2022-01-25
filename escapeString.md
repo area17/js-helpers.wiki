@@ -1,5 +1,3 @@
-# escapeString
-
 ## description
 Strips a string of HTML and returns a URI encoded string of the text content of a string,
 useful for social sharing links

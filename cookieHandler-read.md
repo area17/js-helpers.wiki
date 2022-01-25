@@ -1,5 +1,3 @@
-# cookieHandler.cookieRead
-
 ## description
 Returns the value of a named cookie
 

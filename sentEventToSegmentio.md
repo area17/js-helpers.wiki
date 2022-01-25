@@ -1,5 +1,3 @@
-# sentEventToSegmentio
-
 ## description
 Tracks site wide requests for analytics events. Catches events before segment.io is ready, stores them and tries them again when it is ready. Follows conventions from segment.io: https://segment.com/docs/libraries/analytics.js/#selecting-integrations
 Checks a meta tag on init for identifying the user

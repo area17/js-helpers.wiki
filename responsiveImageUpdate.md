@@ -1,5 +1,3 @@
-# responsiveImageUpdate
-
 ## description
 Safari doesn't reassess `srcset` with resize, see: https://bugs.webkit.org/show_bug.cgi?id=149899
 

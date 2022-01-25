@@ -1,5 +1,3 @@
-# fontLoadObserver
-
 ## description
 Adds a class and to the document and writes a cookie when fonts have loaded. Your project maybe using something like Typekit that comes with its own font observers.
 

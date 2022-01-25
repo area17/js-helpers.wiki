@@ -1,5 +1,3 @@
-# getOffset
-
 ## description
 Get the current coordinates of a node, relative to the document, corrected by scroll. Uses `getBoundingClientRect`
 

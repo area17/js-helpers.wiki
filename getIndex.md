@@ -1,5 +1,3 @@
-# getIndex
-
 ## description
 Returns the index of a node in a nodeList
 

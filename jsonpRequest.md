@@ -1,5 +1,3 @@
-# jsonpRequest
-
 ## description
 Performs jsonp requests - by writing script tags into the page and setting up the callback function to run on success
 

@@ -1,5 +1,3 @@
-# isBreakpoint
-
 ## description
 Checks if the current breakpoint matches the passed breakpoint. Breakpoints are hardcoded to the common A17 Boilerplate sizes - xsmall, small, medium, large, xlarge, xxlarge. It supports querying with or without the +/- modifiers. 
 

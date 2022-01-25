@@ -1,5 +1,3 @@
-# queryStringHandler.fromObject
-
 ## description
 Takes an object and turns it into a query string
 

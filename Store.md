@@ -1,5 +1,3 @@
-# Store
-
 ## description
 Create your store with actions, mutations and an initial state.
 

@@ -1,5 +1,3 @@
-# cookieHandler.cookieDelete
-
 ## description
 Deletes a named cookie
 

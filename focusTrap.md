@@ -1,5 +1,3 @@
-# focusTrap
-
 ## description
 Traps keyboard tabbing focus within a node; so if you open a modal and you want the users tab focus to stay within that modal. Helps accessibility as users won't be able to tab focus outside of the active element.
 

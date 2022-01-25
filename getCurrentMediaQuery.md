@@ -1,5 +1,3 @@
-# getCurrentMediaQuery
-
 ## description
 Returns the current media query in use by looking at the font-family of the head of the document and text in pseudo content on the body. Useful for running JS functions at certain breakpoints without holding breakpoint size information in CSS and JS.
 

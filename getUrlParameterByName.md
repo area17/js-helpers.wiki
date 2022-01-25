@@ -1,5 +1,3 @@
-# getUrlParameterByName
-
 ## description
 Returns value of a parameter from a query string
 

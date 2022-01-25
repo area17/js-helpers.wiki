@@ -1,5 +1,3 @@
-# resized
-
 ## description
 Debounces window resize, also checks if current media query has changed
 

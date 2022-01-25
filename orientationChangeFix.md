@@ -1,5 +1,3 @@
-# orientationChangeFix
-
 ## description
 Stopping iOS devices scaling up when rotating from portrait to landscape
 

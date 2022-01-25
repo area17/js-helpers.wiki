@@ -1,5 +1,3 @@
-# purgeProperties
-
 ## description
 Removes all properties from an object, useful in cleaning up when destroying a method
 

@@ -1,5 +1,3 @@
-# setFocusOnTarget
-
 ## description
 Sets focus on a node
 

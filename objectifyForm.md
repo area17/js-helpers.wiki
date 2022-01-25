@@ -1,5 +1,3 @@
-# objectifyForm
-
 ## description
 Generates a JS Object out of a form. **Note:** does not add items from `input[type=file]` or `input[disabled]`.
 

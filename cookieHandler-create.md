@@ -1,5 +1,3 @@
-# cookieHandler.cookieCreate
-
 ## description
 Creates a cookie with optional expiration date
 
