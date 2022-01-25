@@ -16,48 +16,48 @@ or, cherry pick individual helpers:
 
 ## Available helpers
 
-* [ajaxRequest](/ajaxRequest) - Performs ajax requests
+* [ajaxRequest](/area17/js-helpers/wiki/ajaxRequest) - Performs ajax requests
 * cookieHandler - cookie helpers
-  * [create](/cookieHandler-create) - Creates a cookie with optional expiration date
-  * [delete](/cookieHandler-delete) - Deletes a named cookie
-  * [read](/cookieHandler-read) - Returns the value of a named cookie
-* [copyTextToClipboard](/copyTextToClipboard) - Copies text to clipboard
-* [debounce](/debounce) - Debounced function call
-* [escapeString](/escapeString) - Escapes and URL encodes a string
-* [extend](/extend) - Merges the contents of two objects together
-* [focusDisplayHandler](/focusDisplayHandler) - adds `data-focus-method` to `document.activeElement` which differentiates between keyboard, mouse and touch focus
-* [focusTrap](/focusTrap) - trap keyboard tab focus within an element
-* [getCurrentMediaQuery](/getCurrentMediaQuery) - Returns the current media query in use in the CSS
-* [getIndex](/getIndex) - Returns the index of a node in a nodeList
-* [getMetaContentByName](/getMetaContentByName) - Returns a metatag content by name
-* [getOffset](/getOffset) - Get the current coordinates of a node, relative to the document (uses `getBoundingClientRect`)
-* [getUrlParameterByName](/getUrlParameterByName) - Returns value of a parameter from a query string
-* [keyCodes](/keyCodes) - Abstraction of commonly used keycodes **NB: object not a function**
-* [ios100vhFix](/ios100vhFix) - stop iOS devices scaling up when rotating from portrait to landscape
-* [isBreakpoint](/isBreakpoint) - compare a breakpoint string against current CSS breakpoint
-* [jsonpRequest](/jsonpRequest) - Performs JSONP requests
-* [messages](/messages) - Growl like messages
-* [objectifyForm](/objectifyForm) - Generates a JS Object out of a form
-* [orientationChangeFix](/orientationChangeFix) - Stopping iOS devices scaling up when rotating from portrait to landscape
-* [purgeProperties](/purgeProperties) - Removes all properties from an object
+  * [create](/area17/js-helpers/wiki/cookieHandler-create) - Creates a cookie with optional expiration date
+  * [delete](/area17/js-helpers/wiki/cookieHandler-delete) - Deletes a named cookie
+  * [read](/area17/js-helpers/wiki/cookieHandler-read) - Returns the value of a named cookie
+* [copyTextToClipboard](/area17/js-helpers/wiki/copyTextToClipboard) - Copies text to clipboard
+* [debounce](/area17/js-helpers/wiki/debounce) - Debounced function call
+* [escapeString](/area17/js-helpers/wiki/escapeString) - Escapes and URL encodes a string
+* [extend](/area17/js-helpers/wiki/extend) - Merges the contents of two objects together
+* [focusDisplayHandler](/area17/js-helpers/wiki/focusDisplayHandler) - adds `data-focus-method` to `document.activeElement` which differentiates between keyboard, mouse and touch focus
+* [focusTrap](/area17/js-helpers/wiki/focusTrap) - trap keyboard tab focus within an element
+* [getCurrentMediaQuery](/area17/js-helpers/wiki/getCurrentMediaQuery) - Returns the current media query in use in the CSS
+* [getIndex](/area17/js-helpers/wiki/getIndex) - Returns the index of a node in a nodeList
+* [getMetaContentByName](/area17/js-helpers/wiki/getMetaContentByName) - Returns a metatag content by name
+* [getOffset](/area17/js-helpers/wiki/getOffset) - Get the current coordinates of a node, relative to the document (uses `getBoundingClientRect`)
+* [getUrlParameterByName](/area17/js-helpers/wiki/getUrlParameterByName) - Returns value of a parameter from a query string
+* [keyCodes](/area17/js-helpers/wiki/keyCodes) - Abstraction of commonly used keycodes **NB: object not a function**
+* [ios100vhFix](/area17/js-helpers/wiki/ios100vhFix) - stop iOS devices scaling up when rotating from portrait to landscape
+* [isBreakpoint](/area17/js-helpers/wiki/isBreakpoint) - compare a breakpoint string against current CSS breakpoint
+* [jsonpRequest](/area17/js-helpers/wiki/jsonpRequest) - Performs JSONP requests
+* [messages](/area17/js-helpers/wiki/messages) - Growl like messages
+* [objectifyForm](/area17/js-helpers/wiki/objectifyForm) - Generates a JS Object out of a form
+* [orientationChangeFix](/area17/js-helpers/wiki/orientationChangeFix) - Stopping iOS devices scaling up when rotating from portrait to landscape
+* [purgeProperties](/area17/js-helpers/wiki/purgeProperties) - Removes all properties from an object
 * queryStringHandler
-  * [toObject](/queryStringHandler-toObject) - Takes the passed URL, or the current browser URL and returns an object of query string parameters
-  * [fromObject](/queryStringHandler-fromObject) - Takes an object and turns it into a query string
-  * [updateParameter](/queryStringHandler-updateParameter) - Updates a specified url parameter to a new value
-* [resized](/resized) - What to do on document resize, also checks if current media query has changed
-* [responsiveImageUpdate](/responsiveImageUpdate) - force Safari to re-asses `srcset` on resize
-* [scrollToY](/scrollToY) - Animated scroll to position
-* [sentEventToSegmentio](/sentEventToSegmentio) - Tracks site wide requests for analytics events. Catches events before segment.io is ready, stores them and tries them again when it is ready. Follows conventions from segment.io: https://segment.com/docs/libraries/analytics.js/#selecting-integrations Checks a meta tag on init for identifying the user
-* [setFocusOnTarget](/setFocusOnTarget) - Sets focus on target node
-* [Store](/Store) - Create your store with actions, mutations and an initial state
+  * [toObject](/area17/js-helpers/wiki/queryStringHandler-toObject) - Takes the passed URL, or the current browser URL and returns an object of query string parameters
+  * [fromObject](/area17/js-helpers/wiki/queryStringHandler-fromObject) - Takes an object and turns it into a query string
+  * [updateParameter](/area17/js-helpers/wiki/queryStringHandler-updateParameter) - Updates a specified url parameter to a new value
+* [resized](/area17/js-helpers/wiki/resized) - What to do on document resize, also checks if current media query has changed
+* [responsiveImageUpdate](/area17/js-helpers/wiki/responsiveImageUpdate) - force Safari to re-asses `srcset` on resize
+* [scrollToY](/area17/js-helpers/wiki/scrollToY) - Animated scroll to position
+* [sentEventToSegmentio](/area17/js-helpers/wiki/sentEventToSegmentio) - Tracks site wide requests for analytics events. Catches events before segment.io is ready, stores them and tries them again when it is ready. Follows conventions from segment.io: https://segment.com/docs/libraries/analytics.js/#selecting-integrations Checks a meta tag on init for identifying the user
+* [setFocusOnTarget](/area17/js-helpers/wiki/setFocusOnTarget) - Sets focus on target node
+* [Store](/area17/js-helpers/wiki/Store) - Create your store with actions, mutations and an initial state
 
 ## Deprecated
 
-* [fontLoadObserver](/fontLoadObserver) - Adds a class and to the document and writes a cookie when fonts have loaded
-* [forEach](/forEach) - run a function on each item of an array
-* [lazyLoad](/lazyLoad) - Lazy load images, videos, iframes, a A17-helperised version of: [https://github.com/area17/lazyload](https://github.com/area17/lazyload)
-* [manageBehaviors](/manageBehaviors) - inits and manages page data-behaviors on initial load and on page update
-* [triggerCustomEvent](/triggerCustomEvent) - Triggers a custom event
+* [fontLoadObserver](/area17/js-helpers/wiki/fontLoadObserver) - Adds a class and to the document and writes a cookie when fonts have loaded
+* [forEach](/area17/js-helpers/wiki/forEach) - run a function on each item of an array
+* [lazyLoad](/area17/js-helpers/wiki/lazyLoad) - Lazy load images, videos, iframes, a A17-helperised version of: [https://github.com/area17/lazyload](https://github.com/area17/lazyload)
+* [manageBehaviors](/area17/js-helpers/wiki/manageBehaviors) - inits and manages page data-behaviors on initial load and on page update
+* [triggerCustomEvent](/area17/js-helpers/wiki/triggerCustomEvent) - Triggers a custom event
 
 ## Developing
 
