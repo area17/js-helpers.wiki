@@ -52,3 +52,9 @@ Useful for running JS functions at certain breakpoints without holding breakpoin
 ```js
 var mq = getCurrentMediaQuery(); // returns 'lg' (if viewport at lg size)
 ```
+
+## notes
+
+If you are using [A17 Tailwind Plugins](https://github.com/area17/tailwind-plugins), [A17 SCSS Utilities](https://github.com/area17/scss-utilities) (or BP7) it is likely that these CSS `:root` variables are already being output for you.
+
+If you are using `isBreakpoint` within a behavior JS file with [A17 Behaviors](https://github.com/area17/a17-behaviors/) - then you can use `this.isBreakpoint('medium')` without importing/including this helper. Assuming you follow the [A17 Behaviors Setup](https://github.com/area17/a17-behaviors/wiki/Setup), especially [passing in breakpoint info](https://github.com/area17/a17-behaviors/wiki/Setup) then `isBreakpoint` within behaviors will know the application breakpoints without being specified.
