@@ -1,34 +1,49 @@
 ## description
-Checks if the current breakpoint matches the passed breakpoint. Breakpoints are hardcoded to the common A17 Boilerplate sizes - xsmall, small, medium, large, xlarge, xxlarge. It supports querying with or without the +/- modifiers. 
 
-Returns the current media query in use by looking at the font-family of the head of the document and text in pseudo content on the body. Useful for running JS functions at certain breakpoints without holding breakpoint size information in CSS and JS.
+Checks if the current breakpoint matches the passed breakpoint. It supports querying with or without +/- modifiers. 
 
-You can override the default breakpoints using the `breakpoints` property on the global `A17` object in app.js.
+Uses [`getCurrentMediaQuery`](getCurrentMediaQuery) to read a CSS variable describing the name of the current breakpoint, [see `getCurrentMediaQuery` doc](https://github.com/area17/js-helpers/wiki/getCurrentMediaQuery).
 
 ## requires
-* [getCurrentMediaQuery](getCurrentMediaQuery)
+* [`getCurrentMediaQuery`](getCurrentMediaQuery)
 
 ## parameters
-* bp - required - the breakpoint to match current breakpoint against
+* breakpoint - required - the breakpoint to match current breakpoint against
+* breakpoints - optional - array of breakpoint names to test against
 
 ## returns
 * boolean
 
 ## example usage:
 ```js
-// returns true (if viewport is 'medium' size)
-var isMediumViewport = isBreakpoint('medium');
+// returns true (if viewport is 'md' size)
+var isMediumViewport = isBreakpoint('md');
 
-// returns true (if viewport is 'large', 'xlarge' or 'xxlarge' size)
-var isLargerViewport = isBreakpoint('large+');
+// returns true (if viewport is 'lg', 'lg' or 'xxlarge' lg)
+var isLargerViewport = isBreakpoint('lg+');
 
-// returns true (if viewport is 'small' or 'xsmall' size)
-var isSmallerViewport = isBreakpoint('small-');
+// returns true (if viewport is 'sm' or 'xs' size)
+var isSmallerViewport = isBreakpoint('sm-');
 ```
+
+## Specifying your application breakpoints
+
+The default list of breakpoints is: `['xs', 'sm', 'md', 'lg', 'xl', 'xxl']`
+
+You can override this by including your application breakpoints, smallest to largest, as an array as the optional second parameter:
+
+```js
+// returns true (if viewport is 'medium' size)
+var applicationBreakpoints = ['small', 'medium', 'large', 'xlarge'];
+var isMediumViewport = isBreakpoint('medium', applicationBreakpoints);
+```
+
+Or, you can set this globally using:
 
 ```js
 // app.js
 // override default breakpoints (optional)
 var A17 = window.A17 || {};
 A17.breakpoints = [ 'small', 'medium', 'large' ];
+var isMediumViewport = isBreakpoint('medium');
 ```
