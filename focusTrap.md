@@ -1,8 +1,11 @@
 ## description
 Traps keyboard tabbing focus within a node; so if you open a modal and you want the users tab focus to stay within that modal. Helps accessibility as users won't be able to tab focus outside of the active element.
 
+`3.1.0` brings an updated backwards compatible version
+
 ## requires
 * setFocusOnTarget (handled automatically)
+* getFocusableElements (from `3.1.0` - handled automatically)
 
 ## parameters
 * none
