@@ -17,7 +17,7 @@ Removes or replaces non printable characters from a string, whilst leaving ASCII
 Using default input from [www.soscisurvey.de/tools/view-chars](https://www.soscisurvey.de/tools/view-chars.php):
 
 ```js
-let str = removeNonePrintableCharacters(`See what's hidden in your string… or be​hind﻿`); // 'Seewhat's hidden in your string…or behind'
+let str = removeNonePrintableCharacters(`See what's hidden in your string… or be​hind﻿`); // 'Seewhat's hidden in your string… or behind'
 ```
 
 With `replaceMode` set to `true`:
