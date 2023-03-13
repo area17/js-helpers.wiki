@@ -25,6 +25,7 @@ or, cherry pick individual helpers:
 * [extend](/area17/js-helpers/wiki/extend) - Merges the contents of two objects together
 * [focusDisplayHandler](/area17/js-helpers/wiki/focusDisplayHandler) - adds `data-focus-method` to `document.activeElement` which differentiates between keyboard, mouse and touch focus
 * [focusTrap](/area17/js-helpers/wiki/focusTrap) - trap keyboard tab focus within an element
+* [generateCsv](/area17/js-helpers/wiki/generateCsv) - generates a CSV string from a data array
 * [getCurrentMediaQuery](/area17/js-helpers/wiki/getCurrentMediaQuery) - Returns the current media query in use in the CSS
 * [getIndex](/area17/js-helpers/wiki/getIndex) - Returns the index of a node in a nodeList
 * [getMetaContentByName](/area17/js-helpers/wiki/getMetaContentByName) - Returns a metatag content by name
