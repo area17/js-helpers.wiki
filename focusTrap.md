@@ -30,12 +30,14 @@ To trap focus, where `element` is the node you want to trap focus within:
 
 ```js
 triggerCustomEvent(document, 'focus:trap', {
-  element: modalNode
+  el: modalNode,
 });
+// focus is now trapped inside the `modalNode`
 ```
 
 To un-trap focus:
 
 ```js
 triggerCustomEvent(document, 'focus:untrap');
+// focus is now released
 ```
