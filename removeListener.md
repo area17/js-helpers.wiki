@@ -9,6 +9,7 @@ Remove event listeners to node lists instead of singular nodes.
 
 ## parameters
 * nodes - required - DOM NodeList to remove event listeners from
+* type - required - event type being listened to
 * func - required - the function to attach
 * options - optional - event listener options
 
@@ -19,7 +20,7 @@ Remove event listeners to node lists instead of singular nodes.
 ```js
 function handler() {};
 
-listeners.remove(document.querySelectorAll('btn'), handler);
+listeners.remove(document.querySelectorAll('button'), 'click', handler);
 ```
 
 With `options` set:
@@ -27,7 +28,7 @@ With `options` set:
 ```js
 function handler() {};
 
-listeners.remove(document.querySelectorAll('btn'), handler, { passive: true, once: true });
+listeners.remove(document.querySelectorAll('button'), 'click', handler, { passive: true, once: true });
 ```
 
 **Note** Remember, if you want to remove event listeners, you need to specify the same function reference and same options when removing as when adding.
