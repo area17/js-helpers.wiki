@@ -27,7 +27,9 @@ or, cherry pick individual helpers:
 * [extend](/area17/js-helpers/wiki/extend) - Merges the contents of two objects together
 * [focusDisplayHandler](/area17/js-helpers/wiki/focusDisplayHandler) - adds `data-focus-method` to `document.activeElement` which differentiates between keyboard, mouse and touch focus
 * [focusTrap](/area17/js-helpers/wiki/focusTrap) - trap keyboard tab focus within an element
+* [generateCsv](/area17/js-helpers/wiki/generateCsv) - generates a CSV string from a data array
 * [getCurrentMediaQuery](/area17/js-helpers/wiki/getCurrentMediaQuery) - Returns the current media query in use in the CSS
+* [getFocusableElements](/area17/js-helpers/wiki/getFocusableElements) - `3.1.0` - Returns a list of focusable elements from within a target
 * [getIndex](/area17/js-helpers/wiki/getIndex) - Returns the index of a node in a nodeList
 * [getMetaContentByName](/area17/js-helpers/wiki/getMetaContentByName) - Returns a metatag content by name
 * [getOffset](/area17/js-helpers/wiki/getOffset) - Get the current coordinates of a node, relative to the document (uses `getBoundingClientRect`)
@@ -35,8 +37,13 @@ or, cherry pick individual helpers:
 * [keyCodes](/area17/js-helpers/wiki/keyCodes) - Abstraction of commonly used keycodes **NB: object not a function**
 * [ios100vhFix](/area17/js-helpers/wiki/ios100vhFix) - stop iOS devices scaling up when rotating from portrait to landscape
 * [isBreakpoint](/area17/js-helpers/wiki/isBreakpoint) - compare a breakpoint string against current CSS breakpoint
+* [isVisible](/area17/js-helpers/wiki/isVisible) - `3.1.0` - reports if an element is visible or not
 * [jsonpRequest](/area17/js-helpers/wiki/jsonpRequest) - Performs JSONP requests
+* listeners - `3.1.0`
+  * [addListener](/area17/js-helpers/wiki/addListener) - Add event listeners to node lists
+  * [removeListener](/area17/js-helpers/wiki/removeListener) - Remove event listeners from node lists
 * [messages](/area17/js-helpers/wiki/messages) - Growl like messages
+* [nl2br](/area17/js-helpers/wiki/nl2br) - `3.1.0` - Inserts HTML line breaks (`<br>`) before all newlines in a string
 * [objectifyForm](/area17/js-helpers/wiki/objectifyForm) - Generates a JS Object out of a form
 * [orientationChangeFix](/area17/js-helpers/wiki/orientationChangeFix) - Stopping iOS devices scaling up when rotating from portrait to landscape
 * [purgeProperties](/area17/js-helpers/wiki/purgeProperties) - Removes all properties from an object
@@ -44,6 +51,11 @@ or, cherry pick individual helpers:
   * [toObject](/area17/js-helpers/wiki/queryStringHandler-toObject) - Takes the passed URL, or the current browser URL and returns an object of query string parameters
   * [fromObject](/area17/js-helpers/wiki/queryStringHandler-fromObject) - Takes an object and turns it into a query string
   * [updateParameter](/area17/js-helpers/wiki/queryStringHandler-updateParameter) - Updates a specified url parameter to a new value
+* [removeEmoji](/area17/js-helpers/wiki/removeEmoji) - `3.1.0` - Remove Emoji from strings
+* [removeHTMLentities](/area17/js-helpers/wiki/removeHTMLentities) - `3.1.0` - Remove or replace HTML entities from strings
+* [removeNoneASCIICharacters](/area17/js-helpers/wiki/removeNoneASCIICharacters) - `3.1.0` - Removes non ASCII characters from a string
+* [removeNonePrintableCharacters](/area17/js-helpers/wiki/removeNonePrintableCharacters) - `3.1.0` - Remove or replace non printable characters from a string
+* [replaceAccentedCharacters](/area17/js-helpers/wiki/replaceAccentedCharacters) - `3.1.0` - Replace accented characters (Diacritics) with regular ASCII characters
 * [resized](/area17/js-helpers/wiki/resized) - What to do on document resize, also checks if current media query has changed
 * [responsiveImageUpdate](/area17/js-helpers/wiki/responsiveImageUpdate) - force Safari to re-asses `srcset` on resize
 * [scrollToY](/area17/js-helpers/wiki/scrollToY) - Animated scroll to position
