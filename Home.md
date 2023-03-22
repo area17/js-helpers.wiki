@@ -57,6 +57,8 @@ or, cherry pick individual helpers:
 * [removeNonePrintableCharacters](/area17/js-helpers/wiki/removeNonePrintableCharacters) - `3.1.0` - Remove or replace non printable characters from a string
 * [replaceAccentedCharacters](/area17/js-helpers/wiki/replaceAccentedCharacters) - `3.1.0` - Replace accented characters (Diacritics) with regular ASCII characters
 * [resized](/area17/js-helpers/wiki/resized) - What to do on document resize, also checks if current media query has changed
+* [responsiveImageSizes](/area17/js-helpers/wiki/responsiveImageSizes) - `3.2.0` - generates HTML `sizes` string
+* [responsiveImageSrcset](/area17/js-helpers/wiki/responsiveImageSrcset) - `3.2.0` - generates HTML `srcset` string
 * [responsiveImageUpdate](/area17/js-helpers/wiki/responsiveImageUpdate) - force Safari to re-asses `srcset` on resize
 * [scrollToY](/area17/js-helpers/wiki/scrollToY) - Animated scroll to position
 * [sentEventToSegmentio](/area17/js-helpers/wiki/sentEventToSegmentio) - Tracks site wide requests for analytics events. Catches events before segment.io is ready, stores them and tries them again when it is ready. Follows conventions from segment.io: https://segment.com/docs/libraries/analytics.js/#selecting-integrations Checks a meta tag on init for identifying the user
